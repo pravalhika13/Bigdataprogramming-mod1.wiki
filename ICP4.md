@@ -84,6 +84,29 @@ We need medals for shooting hence sport="shooting" category is given for a count
 
 **Task 3** : Creating 3 tables movies, ratings and users and performing queries on it.
 
+Dataset:https://umkc.box.com/s/m3i7oabkj00boxuiskv5d4aoklh85w3x
+
+![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/icp4/documentation/3-1.PNG?raw=true)
+
+
+**List all movies with genre of movie is “Action” and “Drama”**
+
+
+![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/icp4/documentation/3-2.PNG?raw=true)
+
+
+**For Ratings table: List movie ids of all movies with rating equal to 5**
+
+
+![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/icp4/documentation/3-3.PNG?raw=true)
+
+
+**Find top 11 average rated "Action" movies with descending order of rating.**
+
+
+![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/icp4/documentation/3-4.PNG?raw=true)
+
+
 
 
 
