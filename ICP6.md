@@ -1,8 +1,12 @@
-Name: Pravalhika Kampally
+**Name: Pravalhika Kampally**
 
-Class ID: 12
+**Class ID: 12**
 
-Task: 
+**Task: Solr & Lucene**
+
+1.Film Dataset
+
+Datasethttps://github.com/apache/lucene-solr/blob/master/solr/example/films/films.csv
 
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/ICP6/1-1.PNG)
 
@@ -31,6 +35,11 @@ Task:
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/ICP6/1-14.PNG)
 
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/ICP6/1-15.PNG)
+
+
+2.Books Dataset
+
+Dataset: https://github.com/apache/lucene-solr/blob/master/solr/example/exampledocs/books.csv
 
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/ICP6/f-1.PNG)
 
