@@ -1,13 +1,25 @@
 LAB REPORT -1
+
 Team ID: 11
+
+
 Name: Pravalhika Kampally (Class ID: 12) 
+
             Part -2 with respective wiki and documentation
+
             Joshmitha Thammareddy( Class ID: 25)
+
              Part-3 with respective wiki and documentation
+
             Rupesh Sai Ram Doddala (Class ID: 7)
+
              Part-1 with respective wiki and documentation
+
 TASK 1: Map Reduce Algorithm
+
+
 Finding Facebook common friends problem and run the MapReduce job on Apache Hadoop.
+
 
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/lab1/documentation/1.PNG)
 
