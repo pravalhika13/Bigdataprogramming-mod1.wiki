@@ -3,7 +3,7 @@ LAB REPORT -1
 Team ID: 11
 
 
-Name:       Pravalhika Kampally (Class ID: 12) 
+Name:     Pravalhika Kampally (Class ID: 12) 
 
             Part -2 with respective wiki and documentation
 
@@ -14,6 +14,8 @@ Name:       Pravalhika Kampally (Class ID: 12)
             Rupesh Sai Ram Doddala (Class ID: 7)
 
              Part-1 with respective wiki and documentation
+
+           
 
 TASK 1: Map Reduce Algorithm
 
