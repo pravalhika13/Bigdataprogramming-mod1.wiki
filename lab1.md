@@ -3,7 +3,7 @@ LAB REPORT -1
 Team ID: 11
 
 
-Name: Pravalhika Kampally (Class ID: 12) 
+Name:       Pravalhika Kampally (Class ID: 12) 
 
             Part -2 with respective wiki and documentation
 
