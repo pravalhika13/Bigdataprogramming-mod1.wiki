@@ -87,11 +87,10 @@ Mapper phase:
 
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/lab1/documentation/2-6.PNG)
 
-Reducer Phase:
+
 
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/lab1/documentation/2-7.PNG)
 
-Driver phase:
 
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/lab1/documentation/2-8.PNG)
 
