@@ -4,6 +4,10 @@
 
 **Task**: Merge Sort and Depth First Search
 
+Merge sort:
+
+merge sort is an efficient, general-purpose, comparison-based sorting algorithm.Initially we will divide the array and merge after sorting.
+
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/m2-icp2/documentation/build.sbt.png)
 
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/m2-icp2/documentation/build2.png?raw=true)
@@ -23,6 +27,10 @@
 
 
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/m2-icp2/documentation/merge5.png)
+
+Then perform sort.
+
+This is the steps occur in schala.
 
 
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/m2-icp2/documentation/merge%20sortby.png?raw=true)
