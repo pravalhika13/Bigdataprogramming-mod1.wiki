@@ -12,6 +12,10 @@ Data file is read and schema is printed using .printSchema
 
 Q2: Concatenate chunks into list & convert to DataFrame
 
+GraphFrames represent graphs: vertices (e.g., users) and edges (e.g., relationships between users).
+
+concat is used to combine any two frames, create a DataFrame and use the lit() function to append a spanish_hi column to the DataFrame. The lit() function is especially useful when making boolean comparisons and give alias name to DERIVED table.
+
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/M2-ICP5/documentation/concatcode.PNG)
 
 Output:
@@ -20,6 +24,8 @@ Output:
 
 Remove duplicates:
 
+distinct() method to pick unique elements present in the RDD
+
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/M2-ICP5/documentation/doccount_code.PNG?raw=true)
 
 Output:
@@ -27,6 +33,8 @@ Output:
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/M2-ICP5/documentation/dockcount.PNG)
 
 Name columns:
+
+withColumnRenamed function on DataFrame is used  to change a column name.
 
 ![](https://github.com/pravalhika13/Bigdataprogramming-mod1/blob/master/M2-ICP5/documentation/namecol_code.PNG)
 
