@@ -1,6 +1,6 @@
 **Name:** Pravalhika Kampally
 
-**Class ID: **12
+**Class ID:** 12
 
 **Input & Output:**
 
